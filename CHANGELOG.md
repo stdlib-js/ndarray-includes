@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-30)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`4c7fb91`](https://github.com/stdlib-js/stdlib/commit/4c7fb9150529d93b9a466d3698c06d2cd745c4b1) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/includes` [(#18027)](https://github.com/stdlib-js/stdlib/pull/18027) _(by Philipp Burckhardt)_
 -   [`e244acb`](https://github.com/stdlib-js/stdlib/commit/e244acbbe298b55c803ea45318d2e4095e417989) - **docs:** improve doctests for ndarray instances in `ndarray/includes` [(#17247)](https://github.com/stdlib-js/stdlib/pull/17247) _(by naman goyal)_
 -   [`b2c57cc`](https://github.com/stdlib-js/stdlib/commit/b2c57ccf2c715eb0d1711b4240e38e03957fb2c4) - **docs:** add missing comments [(#17244)](https://github.com/stdlib-js/stdlib/pull/17244) _(by Philipp Burckhardt)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
